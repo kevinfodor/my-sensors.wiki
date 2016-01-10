@@ -1,0 +1,26 @@
+This section is a brief explanation regarding the logging feature introduced in version 1.4
+
+In version 1.4 of MySensors, a new logging feature was introduced. It allows the logging of sensor events to the local device storage. Once files are stored they can be retrieved using either the USB storage device interface or by using any file browsing application to send the file via WiFi, Bluetooth, email, etc.
+
+All files are stored in the 'MySensors' folder in the device's primary external storage directory. This will vary from device to device but is typically something like; /storage/emulated/0. For example this may typically be located at '/storage/emulated/0/MySensors'
+
+Upon application launch, if it has not already been saved, a text file named 'MySensors.txt' will be created which details a list of all the sensors found. This file can be viewed with any text editor/viewer. This file is only recorded once. It can be recreated if the menu option 'ReWrite Sensor List' is selected. This may be useful if the text file was already created but you want to force recreating it if sensors have been add/removed for testing purposes.
+
+The main application screen (which lists all the available sensors) also has new menu items will will all you to "Delete All Sensor Logs" and also "Show All Sensor Logs". The latter launches a file browser to where the log files are stored.
+
+To create a log file for a particular sensor, select the sensor. Note there is a new button at the bottom center of the view called 'Start Logging' press this button to start logging to an automatically generated file. Press 'Stop Logging' to stop logging and close the log file.
+
+The logged files (when enabled via the 'Start Logging' button) will have an automatically generated file name in the form:
+
+MySensors_&lt;sensor#&gt;\_&lt;sensor type&gt;\_&lt;yyyymmdd>&gt;\_&lt;hhmmss&gt;.csv
+
+For instance: MySensors_2_Gyroscope_20160110_161905.csv
+Would be a Gyroscope log (sensor #2 on this device) collected on January 10th, 2016 at 4:19:05 pm
+
+All sensors events will be logged in a csv format easily accessible via a text editor or Excel.
+
+Each time you press 'Start/Stop' logging a new file will be created. If you leave the sensor view, the log will continue, but pressing back from the sensor view will stop logging and close the file.
+
+From the main application view you can access the saved files by selecting the 'Show All Log Files' menu option.
+
+You may also connect your device to a computer using a USB cable and access the files through the host file system (typically via MTP).
