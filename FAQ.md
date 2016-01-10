@@ -8,7 +8,7 @@ Unfortunately, this should not be mistaken for "logging to a file" which is prob
 
 A: I have added a new logging feature which will write each sensor's event data to a Comma Separated Variable (CSV) file on your device. The logged files (when enable via the 'Start Logging' button) will have an automatically generated file name in the form:
 
-MySensors_<sensor#>_<sensor type>_<yyyymmdd>_<hhmmss>.csv
+MySensors_&lt;sensor#&gt;\_&lt;sensor type&gt;\_&lt;yyyymmdd>&gt;\_&lt;hhmmss&gt;.csv
 
 For instance: MySensors_2_Gyroscope_20160110_161905.csv
 Would be a Gyroscope log (sensor #2 on this device) collected on January 10th, 2016 at 4:19:05 pm
