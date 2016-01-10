@@ -21,6 +21,6 @@ All sensors events will be logged in a csv format easily accessible via a text e
 
 Each time you press 'Start/Stop' logging a new file will be created. If you leave the sensor view, the log will continue, but pressing back from the sensor view will stop logging and close the file.
 
-From the main application view you can access the saved files by selecting the 'Show All Log Files' menu option.
+From the main application view you can access the saved files by selecting the 'Show All Log Files' menu option. Note that to browse the directory where these files are stored you will need to have some sort of file browsing application installed. One of my favorities and very popular application is ES File Explorer File Manager. This application can be found here [ES File Explorer File Manager](https://play.google.com/store/apps/details?id=com.estrongs.android.pop&hl=en)
 
 You may also connect your device to a computer using a USB cable and access the files through the host file system (typically via MTP).
