@@ -6,7 +6,7 @@ Unfortunately, this should not be mistaken for "logging to a file" which is prob
 
 **Q: So, in version 1.4, what is this "logging" feature about?**
 
-A: I have added a new logging feature which will write each sensor's event data to a Comma Separated Variable (CSV) file on your device. The logged files (when enable via the 'Start Logging' button) will have an automatically generated file name in the form:
+A: I have added a new logging feature which will write each sensor's event data to a Comma Separated Variable (CSV) file on your device. The logged files (when enabled via the 'Start Logging' button) will have an automatically generated file name in the form:
 
 MySensors_&lt;sensor#&gt;\_&lt;sensor type&gt;\_&lt;yyyymmdd>&gt;\_&lt;hhmmss&gt;.csv
 
