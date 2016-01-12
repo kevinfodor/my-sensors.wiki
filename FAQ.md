@@ -1,3 +1,7 @@
+**Tell me more about My Android Sensors? Where can I get some background information?**
+
+You can reference the [Android Developers API Guide](http://developer.android.com/guide/index.html) to start. Specifically refer to the section on [Sensors Overview](http://developer.android.com/guide/topics/sensors/sensors_overview.html) here.
+
 **In version 1.3, what is this "logging" feature about?**
 
 I should explain as this feature is somewhat misleading. I added the ability to enable/disabling logging in a previous version. This logging refers to application debug logging for the app to the Android LogCat. This debug logging (real-time) can be viewed using the ADB interface (USB) to the Android Tool Kit running in Eclipse. If you have these tools, you will see when the device is plugged in, and "logging" is enabled for a sensor you will see some formatted debug output for sensor events. The reason this was provided as an enable/disable option was that some users have informed me that it had the effect of slowing down the event responses. So I added the capability to turn it off. Refer to Issue #8 against the project.
@@ -24,4 +28,3 @@ For the sensor view, the value reported is the number of **seconds** since the d
 For the logfile, the value reported is the number of **nanoseconds** since the device was powered on.
 
 This is based upon the timestamp provided by the Sensor Event notification which is documented (sparsely) in the Android SDK. [timestamp field](http://developer.android.com/reference/android/hardware/SensorEvent.html#timestamp). A documentation issue [Issue 7981](https://code.google.com/p/android/issues/detail?id=7981) has been logged with Android, but it is still officially unresolved.
-
