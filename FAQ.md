@@ -4,10 +4,18 @@ You can reference the [Android Developers API Guide](http://developer.android.co
 
 **In version 1.3, what is this "logging" feature about?**
 
-I should explain as this feature is somewhat misleading. I added the ability to enable/disabling logging in a previous version. This logging refers to application debug logging for the app to the Android LogCat. This debug logging (real-time) can be viewed using the ADB interface (USB) to the Android Tool Kit running in Eclipse. If you have these tools, you will see when the device is plugged in, and "logging" is enabled for a sensor you will see some formatted debug output for sensor events. The reason this was provided as an enable/disable option was that some users have informed me that it had the effect of slowing down the event responses. So I added the capability to turn it off. Refer to Issue #8 against the project.
-
-Unfortunately, this should not be mistaken for "logging to a file" which is probably what most people would have expected this does. However since the v1.3 release I have had some requests for simple text file logging. So I have addressed this as part of my response to Issue #9.
-
+<div class="group">
+<a href="url"><img src="https://github.com/kevinfodor/my-sensors/wiki/images/Sensor%20View%20with%20Menu%20Screen%20Shot.png" align="left" height="320" width="180" ></a><p>I should explain as this feature is somewhat misleading. I added the ability to enable/disabling logging in a previous version. 
+<br/>
+<p>This logging refers to application debug logging for the app to the Android LogCat. This debug logging (real-time) can be viewed using the ADB interface (USB) to the Android Tool Kit running in Eclipse. If you have these tools, you will see when the device is plugged in, and "logging" is enabled for a sensor you will see some formatted debug output for sensor events.
+<br/>
+<p>The reason this was provided as an enable/disable option was that some users have informed me that it had the effect of slowing down the event responses. So I added the capability to turn it off. 
+<br/>
+<p>Refer to Issue #8 against the project.
+<br/>
+<p>Unfortunately, this should not be mistaken for "logging to a file" which is probably what most people would have expected this does. However since the v1.3 release I have had some requests for simple text file logging. So I have addressed this as part of my response to Issue #9.
+<br/>
+</div>
 **So, in version 1.4, what is this "logging" feature about?**
 
 I have added a new logging feature which will write each sensor's event data to a Comma Separated Variable (CSV) file on your device. The logged files (when enabled via the 'Start Logging' button) will have an automatically generated file name in the form:
