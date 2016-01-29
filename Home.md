@@ -2,6 +2,8 @@ Welcome to the my-sensors wiki!
 
 This application is a very simple utility which allows you to explore each sensor available on an Android device. This is mainly intended to be an instructional and experimental application to help facilitate further exploration in application development using Android sensors. Each sensor is itemized in a list and when selected displays both informational and real-time data as well as the ability to search for more information on the selected sensor. Anyone is free to distribute, use and abuse this software as necessary. Enjoy!
 
+There is a brief [User's Manual](https://github.com/kevinfodor/my-sensors/wiki/MySensors-Users-Manual) provided in the project Wiki.
+
 The latest release version of MySensors is on [Google Play](https://play.google.com/store/apps/details?id=com.kfodor.MySensors) (Version 1.4)
 
 Downloads can be found here: [MySensors\_v1.4](https://drive.google.com/folderview?id=0B8_Aotc206N6SUFfMXAyRXNEX1k&usp=sharing)
